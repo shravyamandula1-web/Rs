@@ -1,0 +1,7 @@
+Git is a distributed version control system used to manage and track changes in files, especially in software development projects. It helps developers keep a complete history of changes made to the project, so they can easily identify what changes were made, when they were made, and who made them.
+
+One of the main uses of Git is collaboration. Multiple developers can work on the same project at the same time without overwriting each other’s work. Git allows them to create separate branches for developing new features or testing code and later merge the changes into the main project safely.
+
+Git is also useful for backup and recovery. Every version of the project is stored, so if any mistake occurs or files are deleted accidentally, previous versions can be restored easily. It also helps in managing large projects efficiently by organizing code changes properly.
+
+Another important use of Git is version control. Developers can compare different versions of files, track modifications, and maintain project history. Git is widely used in software companies, open-source projects, and by students for project development and teamwork.
